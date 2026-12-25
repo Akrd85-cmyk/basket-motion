@@ -1,0 +1,140 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #10141d;
+    color: #fff;
+    font-family: 'Vazirmatn', sans-serif;
+    line-height: 1.8;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #171e2b;
+    border-bottom: 1px solid #293449;
+}
+
+.logo {
+    color: #ff9638;
+    font-weight: 800;
+    font-size: 21px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #ddd;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #ff9638;
+}
+
+.hero {
+    text-align: center;
+    padding: 110px 20px;
+    background: radial-gradient(circle, #26354a, #10141d 70%);
+}
+
+.tag {
+    color: #ff9638;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #ff9638;
+}
+
+.hero p {
+    color: #b7c0ce;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ff9638;
+    color: #10141d;
+    padding: 12px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #fff;
+    transform: translateY(-3px);
+}
+
+.video-section, .about {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.video-section h2, .about h2 {
+    margin-bottom: 25px;
+    color: #ff9638;
+}
+
+.video-box {
+    max-width: 900px;
+    margin: auto;
+    background: #202a3a;
+    padding: 10px;
+    border-radius: 16px;
+    border: 1px solid #34445c;
+}
+
+video {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+}
+
+.video-section p, .about p {
+    color: #b7c0ce;
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #171e2b;
+    color: #8d99aa;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 12px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
